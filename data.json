@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T07:49+00:00",
+ "generated": "2026-11-30T07:51+00:00",
  "today": "2026-11-30",
  "week_no": 7,
  "race": {
@@ -226,27 +226,21 @@
   }
  ],
  "this_week": {
-  "week": 6,
-  "start": "2026-11-23",
+  "week": 7,
+  "start": "2026-11-30",
   "status": "planned",
   "days": [
    {
     "day": "Mon",
-    "date": "2026-11-23",
+    "date": "2026-11-30",
     "session": "Gym: legs, back, injury prevention",
     "target": "50 min: slow split squats (knee over second toe), side-lying hip abduction, Copenhagen plank, short-foot and calf raises, moderate RDLs. Nothing to failure",
     "tier": "C",
-    "done": [
-     {
-      "sport": "run",
-      "minutes": 28,
-      "km": 6.1
-     }
-    ]
+    "done": []
    },
    {
     "day": "Tue",
-    "date": "2026-11-24",
+    "date": "2026-12-01",
     "session": "Club track: Standard session, controlled",
     "target": "60 min. 2-3 km easy warm-up at 5:20-5:45/km. Reps of 1 km or longer at 4:05-4:15/km, 400-800 m at 3:55-4:05/km, at 10k effort. HR 175 before the last rep: jog the rest",
     "tier": "B",
@@ -294,67 +288,103 @@
    },
    {
     "day": "Wed",
-    "date": "2026-11-25",
-    "session": "Bike sweet spot, 3 x 15 (Zwift)",
-    "target": "73 min: 10 min warm-up, 3 x 15 min at 210-218 W with 5 min at 125-135 W between, 8 min cool-down; 85-90 rpm. HR over 170 in rep 2: ride rep 3 at 200 W",
+    "date": "2026-12-02",
+    "session": "Bike FTP retest (Zwift)",
+    "target": "About 65 min: 15 min warm-up building 120\u2192180 W with 3 \u00d7 1 min at 250 W; 5 min hard at 255\u2013265 W; 10 min easy at 120\u2013130 W; 20 min all-out: first 5 min at 240\u2013245 W, hold to 10 min, then lift only if it feels controlled; 10 min cool-down. 85+ rpm. New FTP = 95% of the 20-min average. Fresh legs, carb meal 2\u20133 hrs before",
     "tier": "B",
     "workout": {
      "sport": "bike",
      "steps": [
       {
        "type": "warmup",
-       "min": 10,
+       "min": 9,
        "power": [
         120,
-        170
+        180
        ],
        "cadence": [
         85,
-        90
-       ]
+        95
+       ],
+       "note": "Build 120 to 180 W"
       },
       {
-       "repeat": 2,
+       "repeat": 3,
        "steps": [
         {
          "type": "interval",
-         "min": 15,
+         "min": 1,
          "power": [
-          210,
-          218
+          245,
+          255
          ],
          "cadence": [
           85,
-          90
+          95
          ],
-         "note": "85-90 rpm"
+         "note": "Opener at 250 W"
         },
         {
          "type": "recovery",
-         "min": 5,
+         "min": 1,
          "power": [
-          125,
-          135
+          120,
+          140
          ]
         }
        ]
       },
       {
        "type": "interval",
-       "min": 15,
+       "min": 5,
        "power": [
-        210,
-        218
+        255,
+        265
        ],
        "cadence": [
         85,
-        90
+        95
        ],
-       "note": "HR over 170 in rep 2: ride this at 200 W"
+       "note": "5 min hard"
+      },
+      {
+       "type": "recovery",
+       "min": 10,
+       "power": [
+        120,
+        130
+       ],
+       "note": "Easy spin"
+      },
+      {
+       "type": "interval",
+       "min": 10,
+       "power": [
+        240,
+        245
+       ],
+       "cadence": [
+        85,
+        95
+       ],
+       "note": "20 min all-out, first half: 240-245 W, don't go faster"
+      },
+      {
+       "type": "interval",
+       "min": 10,
+       "power": [
+        240,
+        270
+       ],
+       "cadence": [
+        85,
+        95
+       ],
+       "note": "Second half: lift only if it feels controlled. New FTP = 95% of the 20-min average"
       },
       {
        "type": "cooldown",
-       "min": 8,
+       "min": 10,
        "power": [
         110,
         130
@@ -362,19 +392,13 @@
       }
      ]
     },
-    "done": [
-     {
-      "sport": "run",
-      "minutes": 72,
-      "km": 13.0
-     }
-    ]
+    "done": []
    },
    {
     "day": "Thu",
-    "date": "2026-11-26",
-    "session": "Club tempo + easy there and home, 75 min",
-    "target": "25 min easy there at 5:20-5:45/km, HR under 145. Club Standard tempo reps at 4:25-4:40/km, HR under 170. Easy home to make 75 min (about 20-25 min), HR under 145. Heavy legs: Shorter session, same 75 min. Carb snack 1-2 hrs before. Solo (on the watch): 2 x 10 min tempo with 2 min jog",
+    "date": "2026-12-03",
+    "session": "Club tempo (Standard) + easy run there and home, 80 min total",
+    "target": "80 min total. Easy there (about 25 min) at 5:20\u20135:45/km, HR under 145. Tempo reps at 4:25\u20134:40/km, HR under 170. Easy home to make 80 min (about 25\u201330 min), HR under 145. Heavy legs after the test: Shorter session, same 80 min. Carb snack 1\u20132 hrs before. Solo (on the watch): 2 \u00d7 10 min tempo with 2 min jog",
     "tier": "A",
     "workout": {
      "sport": "run",
@@ -418,7 +442,7 @@
       },
       {
        "type": "cooldown",
-       "min": 26,
+       "min": 31,
        "pace": [
         "5:45",
         "5:20"
@@ -435,23 +459,17 @@
    },
    {
     "day": "Fri",
-    "date": "2026-11-27",
+    "date": "2026-12-04",
     "session": "Gym: upper, back, shoulder prep",
     "target": "45 min including scapular work; early night",
     "tier": "C",
-    "done": [
-     {
-      "sport": "swim",
-      "minutes": 25,
-      "km": 1.1
-     }
-    ]
+    "done": []
    },
    {
     "day": "Sat",
-    "date": "2026-11-28",
+    "date": "2026-12-05",
     "session": "Long ride, Zone 2, + 15 min brick",
-    "target": "2.5 hrs continuous, Zwift by default (outdoors only if no long stops and the power meter records): 145-165 W (cap 174 W), HR under 145, 85+ rpm, 60 g carbs per hour. Then straight into 15 min (about 2.7 km) at 5:20-5:45/km, HR under 150. 2 hrs is the floor",
+    "target": "2.5 hrs continuous on Zwift: 15 min building 120\u2192145 W, then 145\u2013160 W (cap 174 W), HR under 145, 82\u201388 rpm, 60 g carbs per hour from minute 30. Then straight into 15 min (about 2.7 km) at 5:20\u20135:45/km, HR under 150. 2 hrs is the floor",
     "tier": "A",
     "workout": {
      "sport": "bike",
@@ -474,17 +492,17 @@
        "min": 130,
        "power": [
         145,
-        165
+        160
        ],
        "hr": [
         0,
         145
        ],
        "cadence": [
-        85,
-        95
+        82,
+        88
        ],
-       "note": "Zone 2, continuous: cap 174 W. 60 g carbs per hour. Then 15 min easy run, HR under 150"
+       "note": "Zone 2, continuous: cap 174 W. 60 g carbs per hour from minute 30. Then 15 min easy run, HR under 150"
       },
       {
        "type": "cooldown",
@@ -504,17 +522,11 @@
    },
    {
     "day": "Sun",
-    "date": "2026-11-29",
+    "date": "2026-12-06",
     "session": "Easy swim",
-    "target": "About 1,300 m, 35-40 min, RPE 4-5/10: 200 m easy, 4 x 50 m catch-up drill (15 s rest), 6 x 100 m steady (20 s rest), 4 x 50 m kick, 100 m easy. No pull buoy or paddles; shoulder pain: stop",
+    "target": "About 1,300 m, 35\u201340 min, RPE 4\u20135/10, HR under 150: 200 m easy, 4 \u00d7 50 m catch-up drill (15 s rest), 6 \u00d7 100 m steady at about 2:10/100 m (20 s rest), 4 \u00d7 50 m kick, 100 m easy. No pull buoy or paddles; shoulder pain: stop",
     "tier": "C",
-    "done": [
-     {
-      "sport": "run",
-      "minutes": 38,
-      "km": 7.0
-     }
-    ]
+    "done": []
    }
   ]
  },
@@ -556,26 +568,45 @@
   }
  ],
  "coach": {
-  "week": 5,
-  "week_start": "2026-11-16",
-  "written": "2026-11-22",
-  "verdict": "Most volume yet (about 5 h), but the long run and the long ride both drifted out of Zone 2.",
+  "week": 6,
+  "week_start": "2026-11-23",
+  "written": "2026-11-29",
+  "verdict": "Most volume yet (about 6.0 h) and the cleanest long ride so far, but no tempo in the long run and no brick.",
   "points": [
-   "Long run (Mon): 14.2 km in 62 min at 4:23/km, HR 151, vs 75 min with tempo. Easy parts at HR 145-152 and a hard stretch to HR 175: no clean tempo, no truly easy running.",
-   "Sweet spot (Thu, Zwift): 3 x 12 min at 214 W every rep, cadence 75-79 vs 85-90. HR rose 164 to 168 across reps 2 and 3. Zwift ran the older 3 x 12 version, not 3 x 15.",
-   "Friday: 9.5 km in 51 min, HR 134, with 15 s strides. Easy as it should be.",
-   "Long ride (Sat, outdoors): 40 km, 2:00 moving, but about 40 min at HR 155-175, a 2 h 20 stop and no power recorded. No brick run, no swim, no gym logged.",
-   "Recovery strong: sleep 7.5 h vs 7.1, HRV 101 vs 92 ms, resting HR 46.6 vs 46.4. The body is handling more than you are giving it."
+   "Sweet spot 3 x 15 (Tue, Zwift): all three reps at 214 W, inside 210-218 W, HR 170 in rep 2. Cadence 66-74 vs 85-90 asked.",
+   "Long run (Wed, solo): 13.0 km in 73 min at 5:37/km, HR 130, max 152. Truly easy, but no tempo blocks and 73 of 75 min.",
+   "Long ride (Sat, Zwift): 2:10 continuous at 153 W, HR 136 and falling through the ride: no drift. No brick run.",
+   "Unplanned: Monday 6 km progression to 4:04/km, HR 177-187; Sunday 38 min easy hilly run (HR 139). Swim Friday 1,100 m, last 500 m at HR up to 179. No club track or gym logged.",
+   "Recovery strong: HRV 106 vs 93 ms baseline, resting HR 45.6 vs 46.1, sleep 7.3 h vs 7.1, apart from one poor night before Saturday (HRV 46, resting HR 57)."
   ],
-  "focus": "Continuous 2.5 hr Zone 2 ride on Zwift (145-165 W, HR under 145), then 15 min run. Easy means HR under 145.",
+  "focus": "FTP retest Wednesday on fresh legs, then a 2.5 hr Zone 2 ride with the 15 min run straight after.",
   "flags": [
-   "Long ride broken and above Zone 2",
-   "Long run easy parts too hard",
-   "No swim yet",
-   "Zwift loaded an old workout version"
+   "No brick run",
+   "Monday run went hard",
+   "Low cadence on the bike"
   ]
  },
  "coach_history": [
+  {
+   "week": 5,
+   "week_start": "2026-11-16",
+   "written": "2026-11-22",
+   "verdict": "Most volume yet (about 5 h), but the long run and the long ride both drifted out of Zone 2.",
+   "points": [
+    "Long run (Mon): 14.2 km in 62 min at 4:23/km, HR 151, vs 75 min with tempo. Easy parts at HR 145-152 and a hard stretch to HR 175: no clean tempo, no truly easy running.",
+    "Sweet spot (Thu, Zwift): 3 x 12 min at 214 W every rep, cadence 75-79 vs 85-90. HR rose 164 to 168 across reps 2 and 3. Zwift ran the older 3 x 12 version, not 3 x 15.",
+    "Friday: 9.5 km in 51 min, HR 134, with 15 s strides. Easy as it should be.",
+    "Long ride (Sat, outdoors): 40 km, 2:00 moving, but about 40 min at HR 155-175, a 2 h 20 stop and no power recorded. No brick run, no swim, no gym logged.",
+    "Recovery strong: sleep 7.5 h vs 7.1, HRV 101 vs 92 ms, resting HR 46.6 vs 46.4. The body is handling more than you are giving it."
+   ],
+   "focus": "Continuous 2.5 hr Zone 2 ride on Zwift (145-165 W, HR under 145), then 15 min run. Easy means HR under 145.",
+   "flags": [
+    "Long ride broken and above Zone 2",
+    "Long run easy parts too hard",
+    "No swim yet",
+    "Zwift loaded an old workout version"
+   ]
+  },
   {
    "week": 4,
    "week_start": "2026-11-09",
@@ -2995,11 +3026,11 @@
     "run_min": 139,
     "runs": 3,
     "long_run_min": 72,
-    "long_run_target": 75,
+    "long_run_target": 80,
     "bike_min": 0,
     "rides": 0,
     "long_ride_min": 0,
-    "long_ride_target": 150,
+    "long_ride_target": 180,
     "swim_km": 1.1,
     "load": 309,
     "current": false,
@@ -3011,11 +3042,11 @@
     "run_min": 0,
     "runs": 0,
     "long_run_min": 0,
-    "long_run_target": 85,
+    "long_run_target": 80,
     "bike_min": 0,
     "rides": 0,
     "long_ride_min": 0,
-    "long_ride_target": 195,
+    "long_ride_target": 150,
     "swim_km": 0.0,
     "load": 0,
     "current": true,
