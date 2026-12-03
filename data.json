@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02T07:49+00:00",
- "today": "2026-12-02",
+ "generated": "2026-12-03T07:49+00:00",
+ "today": "2026-12-03",
  "week_no": 7,
  "race": {
   "name": "Ironman 70.3 Oman",
@@ -770,22 +770,6 @@
  ],
  "daily": [
   {
-   "date": "2026-10-08",
-   "sleep_h": 5.18,
-   "sleep_score": 40,
-   "hrv": 50,
-   "hrv_low": 74,
-   "hrv_high": 162,
-   "rhr": 50,
-   "readiness": 10,
-   "acute": 460,
-   "chronic": 379,
-   "weight": null,
-   "hrv_7d": null,
-   "rhr_7d": null,
-   "hrv_base": 93.6
-  },
-  {
    "date": "2026-10-09",
    "sleep_h": 3.25,
    "sleep_score": 26,
@@ -813,8 +797,8 @@
    "acute": 292,
    "chronic": 365,
    "weight": null,
-   "hrv_7d": 62,
-   "rhr_7d": 47.7,
+   "hrv_7d": null,
+   "rhr_7d": null,
    "hrv_base": 93.6
   },
   {
@@ -829,8 +813,8 @@
    "acute": 419,
    "chronic": 388,
    "weight": null,
-   "hrv_7d": 67.8,
-   "rhr_7d": 47.5,
+   "hrv_7d": 73.7,
+   "rhr_7d": 46.7,
    "hrv_base": 93.6
   },
   {
@@ -845,8 +829,8 @@
    "acute": 343,
    "chronic": 381,
    "weight": null,
-   "hrv_7d": 73.6,
-   "rhr_7d": 46.6,
+   "hrv_7d": 79.5,
+   "rhr_7d": 45.8,
    "hrv_base": 93.6
   },
   {
@@ -861,8 +845,8 @@
    "acute": 705,
    "chronic": 453,
    "weight": null,
-   "hrv_7d": 76.5,
-   "rhr_7d": 47.2,
+   "hrv_7d": 81.8,
+   "rhr_7d": 46.6,
    "hrv_base": 93.6
   },
   {
@@ -877,8 +861,8 @@
    "acute": 585,
    "chronic": 449,
    "weight": null,
-   "hrv_7d": 80.3,
-   "rhr_7d": 46.9,
+   "hrv_7d": 85.3,
+   "rhr_7d": 46.3,
    "hrv_base": 93.6
   },
   {
@@ -1664,16 +1648,32 @@
    "hrv_7d": 102.4,
    "rhr_7d": 45.3,
    "hrv_base": 93.6
+  },
+  {
+   "date": "2026-12-03",
+   "sleep_h": null,
+   "sleep_score": null,
+   "hrv": null,
+   "hrv_low": null,
+   "hrv_high": null,
+   "rhr": null,
+   "readiness": null,
+   "acute": null,
+   "chronic": null,
+   "weight": null,
+   "hrv_7d": 102.2,
+   "rhr_7d": 45.3,
+   "hrv_base": 93.6
   }
  ],
  "recovery": {
   "sleep_7d": 7.6,
   "sleep_base": 7.1,
-  "hrv_7d": 102.4,
+  "hrv_7d": 102.2,
   "hrv_base": 93.6,
   "rhr_7d": 45.3,
   "rhr_base": 46.1,
-  "readiness_today": 100,
+  "readiness_today": null,
   "training_status": "PEAKING_1",
   "vo2max": 58.1
  },
@@ -1681,13 +1681,6 @@
   "ref_hr": 140,
   "rest_hr": 46,
   "pmc": [
-   {
-    "date": "2026-08-05",
-    "load": 0,
-    "fitness": 84.5,
-    "fatigue": 57.7,
-    "form": 19.2
-   },
    {
     "date": "2026-08-06",
     "load": 0,
@@ -2520,6 +2513,13 @@
     "fitness": 65.3,
     "fatigue": 33.9,
     "form": 27.4
+   },
+   {
+    "date": "2026-12-03",
+    "load": 0,
+    "fitness": 63.8,
+    "fatigue": 29.0,
+    "form": 31.4
    }
   ],
   "run_pace": [
@@ -2838,15 +2838,15 @@
   "headline": {
    "weeks_back": 6,
    "fitness": {
-    "now": 65.3,
-    "then": 69.7,
-    "change": -4.4
+    "now": 63.8,
+    "then": 70.7,
+    "change": -6.9
    },
-   "form": 27.4,
+   "form": 31.4,
    "run_pace": {
     "now": 315,
-    "then": 324.6,
-    "change": -9.6
+    "then": 321.2,
+    "change": -6.2
    },
    "bike_watts": {
     "now": null,
