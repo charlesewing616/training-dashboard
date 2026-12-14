@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T07:50+00:00",
+ "generated": "2026-12-14T07:52+00:00",
  "today": "2026-12-14",
  "week_no": 9,
  "race": {
@@ -164,17 +164,17 @@
    "week": 9,
    "start": "2026-12-14",
    "phase": "Flex build",
-   "thursday": "90 min total, Standard session",
-   "saturday": "3.5 hrs + 20 min run",
-   "notes": "Swims stay 1 a week; Monday gym becomes the swim; swim CSS test Mon 14 Dec"
+   "thursday": "70 min total, Shorter session",
+   "saturday": "2 hrs + 15 min run",
+   "notes": "Re-entry after weeks 7\u20138 were mostly lost; Monday gym becomes the swim; CSS test moved to week 12"
   },
   {
    "week": 10,
    "start": "2026-12-21",
    "phase": "Flex build",
-   "thursday": "85 min total, Standard session",
-   "saturday": "3 hrs + 20 min run",
-   "notes": "Christmas: minimum week likely"
+   "thursday": "80 min total, Standard session",
+   "saturday": "2.5 hrs + 20 min run",
+   "notes": "Christmas: minimum week likely; FTP retest Wed 23 Dec if HRV is back in range"
   },
   {
    "week": 11,
@@ -188,24 +188,24 @@
    "week": 12,
    "start": "2027-01-04",
    "phase": "Peak",
-   "thursday": "95 min total, Standard session",
-   "saturday": "4 hrs + 30 min run",
-   "notes": "Swims go to 2 a week"
+   "thursday": "85 min total, Standard session",
+   "saturday": "3 hrs + 20 min run",
+   "notes": "Swims go to 2 a week; swim CSS test Mon 4 Jan"
   },
   {
    "week": 13,
    "start": "2027-01-11",
    "phase": "Peak",
-   "thursday": "100 min total, Standard session",
-   "saturday": "4.5 hrs + 30 min run",
+   "thursday": "90 min total, Standard session",
+   "saturday": "3.5 hrs + 30 min run",
    "notes": "FTP retest Wed"
   },
   {
    "week": 14,
    "start": "2027-01-18",
    "phase": "Peak",
-   "thursday": "100 min total, Standard session",
-   "saturday": "4 hrs, 2 \u00d7 45 min at race power + 40 min run",
+   "thursday": "95 min total, Standard session",
+   "saturday": "3.75 hrs, 2 \u00d7 40 min at race power + 30 min run",
    "notes": "Race rehearsal: kit and fuelling"
   },
   {
@@ -226,30 +226,30 @@
   }
  ],
  "this_week": {
-  "week": 8,
-  "start": "2026-12-07",
+  "week": 9,
+  "start": "2026-12-14",
   "status": "planned",
   "days": [
    {
     "day": "Mon",
-    "date": "2026-12-07",
-    "session": "Gym: legs, back, injury prevention",
-    "target": "50 min, first session back so moderate loads: slow split squats (knee over second toe), side-lying hip abduction, Copenhagen plank, short-foot and calf raises, moderate RDLs. Nothing to failure",
+    "date": "2026-12-14",
+    "session": "Easy swim (replaces Monday gym)",
+    "target": "About 1,300 m, 35\u201340 min, RPE 4\u20135/10: 200 m easy, 4 \u00d7 50 m catch-up drill (15 s rest), 6 \u00d7 100 m steady at about 2:10/100 m (20 s rest), 4 \u00d7 50 m kick, 100 m easy. No pull buoy or paddles; shoulder pain: stop. CSS test moved to week 12",
     "tier": "C",
     "done": []
    },
    {
     "day": "Tue",
-    "date": "2026-12-08",
-    "session": "Club track: Standard session, controlled",
-    "target": "60 min. 2-3 km easy warm-up at 5:20-5:45/km. Reps of 1 km or longer at 4:05-4:15/km, 400-800 m at 3:55-4:05/km, at 10k effort. HR 175 before the last rep: jog the rest",
+    "date": "2026-12-15",
+    "session": "Club track: Shorter session, controlled",
+    "target": "50 min. 2\u20133 km easy warm-up at 5:20\u20135:45/km, HR under 145. Reps at 10k effort, no faster: 1 km+ reps at 4:10\u20134:20/km, 400\u2013800 m at 4:00\u20134:10/km. HR 172 before the last rep: jog the rest. 1\u20132 km easy cool-down",
     "tier": "B",
     "workout": {
      "sport": "run",
      "steps": [
       {
        "type": "warmup",
-       "min": 15,
+       "min": 13,
        "pace": [
         "5:45",
         "5:20"
@@ -262,16 +262,16 @@
       },
       {
        "type": "other",
-       "min": 35,
+       "min": 30,
        "pace": [
-        "4:15",
-        "3:55"
+        "4:20",
+        "4:00"
        ],
-       "note": "Club Standard session at 10k effort: 1 km+ reps 4:05-4:15/km, 400-800 m reps 3:55-4:05/km. HR 175 before the last rep: jog the rest"
+       "note": "Club Shorter session at 10k effort: 1 km+ reps 4:10-4:20/km, 400-800 m 4:00-4:10/km. HR 172 before the last rep: jog the rest"
       },
       {
        "type": "cooldown",
-       "min": 10,
+       "min": 7,
        "pace": [
         "5:45",
         "5:20"
@@ -288,16 +288,16 @@
    },
    {
     "day": "Wed",
-    "date": "2026-12-09",
-    "session": "Bike FTP retest (Zwift)",
-    "target": "About 65 min: 15 min warm-up building 120\u2192180 W with 3 \u00d7 1 min at 250 W; 5 min hard at 255\u2013265 W; 10 min easy at 120\u2013130 W; 20 min all-out: first 5 min at 240\u2013245 W, hold to 10 min, then lift only if it feels controlled; 10 min cool-down. 85+ rpm. New FTP = 95% of the 20-min average. Fresh legs, carb meal 2\u20133 hrs before",
+    "date": "2026-12-16",
+    "session": "Bike sweet spot 3 \u00d7 12 min (Zwift)",
+    "target": "70 min: 15 min building 120\u2192180 W; 3 \u00d7 12 min at 205\u2013215 W with 5 min at 120\u2013130 W between; 10 min easy. 80\u201390 rpm. Broadcast HR from the watch. HR over 172 in rep 3 or legs empty: stop after 2 reps",
     "tier": "B",
     "workout": {
      "sport": "bike",
      "steps": [
       {
        "type": "warmup",
-       "min": 9,
+       "min": 15,
        "power": [
         120,
         180
@@ -313,78 +313,30 @@
        "steps": [
         {
          "type": "interval",
-         "min": 1,
+         "min": 12,
          "power": [
-          245,
-          255
+          205,
+          215
          ],
          "cadence": [
-          85,
-          95
+          80,
+          90
          ],
-         "note": "Opener at 250 W"
+         "note": "Sweet spot. HR over 172 in rep 3 or legs empty: stop after 2 reps"
         },
         {
          "type": "recovery",
-         "min": 1,
+         "min": 5,
          "power": [
           120,
-          140
+          130
          ]
         }
        ]
       },
       {
-       "type": "interval",
-       "min": 5,
-       "power": [
-        255,
-        265
-       ],
-       "cadence": [
-        85,
-        95
-       ],
-       "note": "5 min hard"
-      },
-      {
-       "type": "recovery",
-       "min": 10,
-       "power": [
-        120,
-        130
-       ],
-       "note": "Easy spin"
-      },
-      {
-       "type": "interval",
-       "min": 10,
-       "power": [
-        240,
-        245
-       ],
-       "cadence": [
-        85,
-        95
-       ],
-       "note": "20 min all-out, first half: 240-245 W, don't go faster"
-      },
-      {
-       "type": "interval",
-       "min": 10,
-       "power": [
-        240,
-        270
-       ],
-       "cadence": [
-        85,
-        95
-       ],
-       "note": "Second half: lift only if it feels controlled. New FTP = 95% of the 20-min average"
-      },
-      {
        "type": "cooldown",
-       "min": 10,
+       "min": 5,
        "power": [
         110,
         130
@@ -396,9 +348,9 @@
    },
    {
     "day": "Thu",
-    "date": "2026-12-10",
-    "session": "Club tempo (Standard) + easy run there and home, 80 min total",
-    "target": "80 min total. Easy there (about 25 min) at 5:20\u20135:45/km, HR under 145. Tempo reps at 4:25\u20134:40/km, HR under 170. Easy home to make 80 min (about 25\u201330 min), HR under 145. Heavy legs after the test: Shorter session, same 80 min. Carb snack 1\u20132 hrs before. Solo (on the watch): 2 \u00d7 10 min tempo with 2 min jog",
+    "date": "2026-12-17",
+    "session": "Club tempo (Shorter) + easy run there and home, 70 min total",
+    "target": "70 min total. 25 min easy there at 5:20\u20135:45/km, HR under 145. Tempo reps at 4:25\u20134:40/km, HR under 170. Easy home to make 70 min (about 20 min), HR under 145. Carb snack 1\u20132 hrs before",
     "tier": "A",
     "workout": {
      "sport": "run",
@@ -422,12 +374,12 @@
        "steps": [
         {
          "type": "interval",
-         "min": 10,
+         "min": 8,
          "pace": [
           "4:40",
           "4:25"
          ],
-         "note": "Tempo: controlled, HR under 170 (or the club Standard session)"
+         "note": "Tempo: controlled, HR under 170 (or the club Shorter session)"
         },
         {
          "type": "recovery",
@@ -442,7 +394,7 @@
       },
       {
        "type": "cooldown",
-       "min": 31,
+       "min": 25,
        "pace": [
         "5:45",
         "5:20"
@@ -459,17 +411,17 @@
    },
    {
     "day": "Fri",
-    "date": "2026-12-11",
+    "date": "2026-12-18",
     "session": "Gym: upper, back, shoulder prep",
-    "target": "45 min including scapular work; early night",
+    "target": "40 min including scapular work and side-lying hip abduction; early night",
     "tier": "C",
     "done": []
    },
    {
     "day": "Sat",
-    "date": "2026-12-12",
+    "date": "2026-12-19",
     "session": "Long ride, Zone 2, + 15 min brick",
-    "target": "2.5 hrs continuous on Zwift: 15 min building 120\u2192145 W, then 145\u2013160 W (cap 174 W), HR under 145, 82\u201388 rpm, 60 g carbs per hour from minute 30. Then straight into 15 min (about 2.7 km) at 5:20\u20135:45/km, HR under 150. 2 hrs is the floor",
+    "target": "2 hrs continuous on Zwift: 15 min building 120\u2192145 W, then 145\u2013160 W (cap 174 W), HR under 145, 82\u201388 rpm, 60 g carbs per hour from minute 30. Then straight into 15 min (about 2.7 km) at 5:20\u20135:45/km, HR under 150. 90 min is the floor",
     "tier": "A",
     "workout": {
      "sport": "bike",
@@ -489,7 +441,7 @@
       },
       {
        "type": "other",
-       "min": 130,
+       "min": 100,
        "power": [
         145,
         160
@@ -518,20 +470,14 @@
       }
      ]
     },
-    "done": [
-     {
-      "sport": "run",
-      "minutes": 26,
-      "km": 5.3
-     }
-    ]
+    "done": []
    },
    {
     "day": "Sun",
-    "date": "2026-12-13",
-    "session": "Easy swim",
-    "target": "About 1,300 m, 35\u201340 min, RPE 4\u20135/10, HR under 150: 200 m easy, 4 \u00d7 50 m catch-up drill (15 s rest), 6 \u00d7 100 m steady at about 2:10/100 m (20 s rest), 4 \u00d7 50 m kick, 100 m easy. No pull buoy or paddles; shoulder pain: stop",
-    "tier": "C",
+    "date": "2026-12-20",
+    "session": "Off",
+    "target": "Recovery",
+    "tier": "",
     "done": []
    }
   ]
@@ -574,24 +520,44 @@
   }
  ],
  "coach": {
-  "week": 7,
-  "week_start": "2026-11-30",
-  "written": "2026-12-07",
-  "verdict": "Nothing recorded: no activities on Garmin or Strava from 30 Nov to 6 Dec, so week 8 repeats week 7.",
+  "week": 8,
+  "week_start": "2026-12-07",
+  "written": "2026-12-13",
+  "verdict": "One A session, cut short: about 1.5 h logged, so weeks 7 and 8 are mostly lost and the plan is rebuilt from week 9.",
   "points": [
-   "Planned: FTP retest (Wed), 80 min tempo long run (Thu), 2.5 hr Zone 2 ride + 15 min brick (Sat), 1,300 m swim (Sun). Recorded: none of them.",
-   "Last recorded session: 7.0 km easy run on Sun 29 Nov (HR 139). Eight days with no logged training.",
-   "Garmin overnight data stops after 2 Dec (watch not worn or not synced). Up to then: sleep 7.2-8.7 h, HRV 92-116 vs 96 ms baseline, resting HR 42-46.",
-   "Week 8 held at week 7's load: Thursday 80 min instead of 90, Saturday 2.5 hrs + 15 min instead of 3.5 hrs + 20, no race-power blocks yet. Swim CSS test moved to Mon 14 Dec."
+   "Saturday ride: 61 min moving of 2.5 hrs, 153 W average, cadence 64 rpm vs 82-88; no HR recorded on the ride.",
+   "Brick run: 5.35 km at 4:52/km, HR 157, last 3 km at 4:33-4:39/km and HR 163 vs 5:20-5:45/km, HR under 150. Too fast.",
+   "FTP retest, Thursday long run, track, gym and swim: none recorded.",
+   "Recovery dipped: HRV 7-day 66 ms vs 95 baseline (44-67 from 8 to 11 Dec), resting HR 49 vs 46, a 3-hour night on 8-9 Dec, readiness 13-18 on 9-10 Dec. HRV back to about 100 by 12 Dec.",
+   "Rebuilt: Thursday 70/80/85/90/95 min and Saturday 2/2.5/3/3.5/3.75 hrs for weeks 9, 10, 12, 13, 14. FTP retest Wed 23 Dec, swim CSS test Mon 4 Jan."
   ],
-  "focus": "Get the two A sessions done: Thursday 80 min with tempo, Saturday 2.5 hrs Zone 2 then the 15 min run. FTP retest Wednesday on fresh legs.",
+  "focus": "Re-entry week: both A sessions in full (Thursday 70 min with Shorter tempo, Saturday 2 hrs Zone 2 + 15 min run at 5:20-5:45/km). Easy means HR under 145.",
   "flags": [
-   "No training recorded for a week",
-   "Watch not synced since 2 Dec",
-   "FTP retest still to do"
+   "Weeks 7-8 mostly lost",
+   "Brick run too fast",
+   "HRV low 8-11 Dec",
+   "No HR on Zwift rides"
   ]
  },
  "coach_history": [
+  {
+   "week": 7,
+   "week_start": "2026-11-30",
+   "written": "2026-12-07",
+   "verdict": "Nothing recorded: no activities on Garmin or Strava from 30 Nov to 6 Dec, so week 8 repeats week 7.",
+   "points": [
+    "Planned: FTP retest (Wed), 80 min tempo long run (Thu), 2.5 hr Zone 2 ride + 15 min brick (Sat), 1,300 m swim (Sun). Recorded: none of them.",
+    "Last recorded session: 7.0 km easy run on Sun 29 Nov (HR 139). Eight days with no logged training.",
+    "Garmin overnight data stops after 2 Dec (watch not worn or not synced). Up to then: sleep 7.2-8.7 h, HRV 92-116 vs 96 ms baseline, resting HR 42-46.",
+    "Week 8 held at week 7's load: Thursday 80 min instead of 90, Saturday 2.5 hrs + 15 min instead of 3.5 hrs + 20, no race-power blocks yet. Swim CSS test moved to Mon 14 Dec."
+   ],
+   "focus": "Get the two A sessions done: Thursday 80 min with tempo, Saturday 2.5 hrs Zone 2 then the 15 min run. FTP retest Wednesday on fresh legs.",
+   "flags": [
+    "No training recorded for a week",
+    "Watch not synced since 2 Dec",
+    "FTP retest still to do"
+   ]
+  },
   {
    "week": 6,
    "week_start": "2026-11-23",
@@ -667,25 +633,6 @@
     "Tuesday run went hard",
     "Friday HIIT in a recovery week",
     "Short sleep Saturday night"
-   ]
-  },
-  {
-   "week": 2,
-   "week_start": "2026-10-26",
-   "written": "2026-11-01",
-   "verdict": "Bike quality done, but both key sessions came up short of plan.",
-   "points": [
-    "Long run: 9.0 km in 46 min at 5:02/km, HR 143, vs 60 min with 2 x 10 min tempo. No tempo blocks; the whole run sat at a steady 4:46-5:12/km instead.",
-    "Thursday bike: 31 min at 198 W with steps to 265 W (114% FTP) and HR to 180, vs 3 x 10 min at 205-215 W. Shorter and harder than written.",
-    "Long ride moved to Sunday: 53 km, 2:07 moving, HR 143 vs 2-2.5 hrs. Power meter didn't record, so no watts.",
-    "Volume about 4.1 h (bike 3.4 h, run 0.75 h), up from about 2.8 h in week 1.",
-    "Recovery markers good: HRV 7-day 93 vs baseline 88, resting HR 46.7 vs 46.6, sleep 6.9 h average with one very short night."
-   ],
-   "focus": "Ride and run the sessions as written: sweet spot at 205-215 W, easy at 5:20-5:45/km.",
-   "flags": [
-    "Long run short, no tempo",
-    "Long ride short",
-    "Power meter not recording"
    ]
   }
  ],
@@ -3037,11 +2984,11 @@
     "run_min": 26,
     "runs": 1,
     "long_run_min": 26,
-    "long_run_target": 80,
+    "long_run_target": 90,
     "bike_min": 0,
     "rides": 0,
     "long_ride_min": 0,
-    "long_ride_target": 150,
+    "long_ride_target": 210,
     "swim_km": 0.0,
     "load": 99,
     "current": false,
@@ -3053,11 +3000,11 @@
     "run_min": 0,
     "runs": 0,
     "long_run_min": 0,
-    "long_run_target": 90,
+    "long_run_target": 70,
     "bike_min": 0,
     "rides": 0,
     "long_ride_min": 0,
-    "long_ride_target": 210,
+    "long_ride_target": 120,
     "swim_km": 0.0,
     "load": 0,
     "current": true,
