@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T07:52+00:00",
- "today": "2026-12-21",
+ "generated": "2026-12-22T07:50+00:00",
+ "today": "2026-12-22",
  "week_no": 10,
  "race": {
   "name": "Ironman 70.3 Oman",
@@ -231,7 +231,18 @@
     "session": "Easy swim, or home strength if no pool",
     "tier": "C",
     "target": "Swim: about 1,200 m easy, 30\u201335 min, no pull buoy or paddles, shoulder pain: stop. No pool: 30 min of side-lying hip abduction, single-leg glute bridge, split squat (knee tracking over the 2nd toe), band pull-aparts, face pulls or Y-raises, calf raises",
-    "done": []
+    "done": [
+     {
+      "sport": "swim",
+      "minutes": 53,
+      "km": 2.0
+     },
+     {
+      "sport": "strength",
+      "minutes": 97,
+      "km": null
+     }
+    ]
    },
    {
     "day": "Tue",
@@ -705,27 +716,11 @@
    "start": "2026-12-21",
    "run": 0.0,
    "bike": 0.0,
-   "swim": 0.0,
-   "strength": 0.0
+   "swim": 0.88,
+   "strength": 1.62
   }
  ],
  "daily": [
-  {
-   "date": "2026-10-27",
-   "sleep_h": 6.87,
-   "sleep_score": 82,
-   "hrv": 120,
-   "hrv_low": 71,
-   "hrv_high": 159,
-   "rhr": 43,
-   "readiness": 67,
-   "acute": 298,
-   "chronic": 587,
-   "weight": null,
-   "hrv_7d": null,
-   "rhr_7d": null,
-   "hrv_base": 87.4
-  },
   {
    "date": "2026-10-28",
    "sleep_h": 6.63,
@@ -740,7 +735,7 @@
    "weight": null,
    "hrv_7d": null,
    "rhr_7d": null,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-10-29",
@@ -754,9 +749,9 @@
    "acute": 307,
    "chronic": 558,
    "weight": null,
-   "hrv_7d": 109.7,
-   "rhr_7d": 44.3,
-   "hrv_base": 87.4
+   "hrv_7d": null,
+   "rhr_7d": null,
+   "hrv_base": 87.6
   },
   {
    "date": "2026-10-30",
@@ -770,9 +765,9 @@
    "acute": 255,
    "chronic": 532,
    "weight": null,
-   "hrv_7d": 106.2,
-   "rhr_7d": 44.5,
-   "hrv_base": 87.4
+   "hrv_7d": 101.7,
+   "rhr_7d": 45,
+   "hrv_base": 87.6
   },
   {
    "date": "2026-10-31",
@@ -786,9 +781,9 @@
    "acute": 203,
    "chronic": 508,
    "weight": null,
-   "hrv_7d": 91.2,
-   "rhr_7d": 47.6,
-   "hrv_base": 87.4
+   "hrv_7d": 84,
+   "rhr_7d": 48.8,
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-01",
@@ -802,9 +797,9 @@
    "acute": 539,
    "chronic": 554,
    "weight": null,
-   "hrv_7d": 91.7,
-   "rhr_7d": 47.2,
-   "hrv_base": 87.4
+   "hrv_7d": 86,
+   "rhr_7d": 48,
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-02",
@@ -818,9 +813,9 @@
    "acute": 462,
    "chronic": 530,
    "weight": null,
-   "hrv_7d": 95.9,
-   "rhr_7d": 46.6,
-   "hrv_base": 87.4
+   "hrv_7d": 91.8,
+   "rhr_7d": 47.2,
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-03",
@@ -836,7 +831,7 @@
    "weight": null,
    "hrv_7d": 95.9,
    "rhr_7d": 46.4,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-04",
@@ -852,7 +847,7 @@
    "weight": null,
    "hrv_7d": 95,
    "rhr_7d": 46.4,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-05",
@@ -868,7 +863,7 @@
    "weight": null,
    "hrv_7d": 95.3,
    "rhr_7d": 46.6,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-06",
@@ -884,7 +879,7 @@
    "weight": null,
    "hrv_7d": 96.1,
    "rhr_7d": 46.6,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-07",
@@ -900,7 +895,7 @@
    "weight": null,
    "hrv_7d": 104,
    "rhr_7d": 44.7,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-08",
@@ -916,7 +911,7 @@
    "weight": null,
    "hrv_7d": 94.3,
    "rhr_7d": 45.3,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-09",
@@ -932,7 +927,7 @@
    "weight": null,
    "hrv_7d": 92.7,
    "rhr_7d": 45.4,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-10",
@@ -948,7 +943,7 @@
    "weight": null,
    "hrv_7d": 92.9,
    "rhr_7d": 45.4,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-11",
@@ -964,7 +959,7 @@
    "weight": null,
    "hrv_7d": 93,
    "rhr_7d": 45.4,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-12",
@@ -980,7 +975,7 @@
    "weight": null,
    "hrv_7d": 93.3,
    "rhr_7d": 45.3,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-13",
@@ -996,7 +991,7 @@
    "weight": null,
    "hrv_7d": 93.3,
    "rhr_7d": 45.4,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-14",
@@ -1012,7 +1007,7 @@
    "weight": null,
    "hrv_7d": 86.4,
    "rhr_7d": 45.7,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-15",
@@ -1028,7 +1023,7 @@
    "weight": null,
    "hrv_7d": 94.1,
    "rhr_7d": 45.9,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-16",
@@ -1044,7 +1039,7 @@
    "weight": null,
    "hrv_7d": 91.9,
    "rhr_7d": 46.3,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-17",
@@ -1060,7 +1055,7 @@
    "weight": null,
    "hrv_7d": 87,
    "rhr_7d": 47.4,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-18",
@@ -1076,7 +1071,7 @@
    "weight": null,
    "hrv_7d": 86.7,
    "rhr_7d": 47.4,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-19",
@@ -1092,7 +1087,7 @@
    "weight": null,
    "hrv_7d": 86.3,
    "rhr_7d": 47.3,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-20",
@@ -1108,7 +1103,7 @@
    "weight": null,
    "hrv_7d": 86.2,
    "rhr_7d": 47.3,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-21",
@@ -1124,7 +1119,7 @@
    "weight": null,
    "hrv_7d": 96.2,
    "rhr_7d": 47.1,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-22",
@@ -1140,7 +1135,7 @@
    "weight": null,
    "hrv_7d": 91,
    "rhr_7d": 46.9,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-23",
@@ -1156,7 +1151,7 @@
    "weight": null,
    "hrv_7d": 92.3,
    "rhr_7d": 46.3,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-24",
@@ -1172,7 +1167,7 @@
    "weight": null,
    "hrv_7d": 95.6,
    "rhr_7d": 45.4,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-25",
@@ -1188,7 +1183,7 @@
    "weight": null,
    "hrv_7d": 98.6,
    "rhr_7d": 45.3,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-26",
@@ -1204,7 +1199,7 @@
    "weight": null,
    "hrv_7d": 98.4,
    "rhr_7d": 45.4,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-27",
@@ -1220,7 +1215,7 @@
    "weight": null,
    "hrv_7d": 101.4,
    "rhr_7d": 44.7,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-28",
@@ -1236,7 +1231,7 @@
    "weight": null,
    "hrv_7d": 94,
    "rhr_7d": 46,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-29",
@@ -1252,7 +1247,7 @@
    "weight": null,
    "hrv_7d": 104.1,
    "rhr_7d": 45.1,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-11-30",
@@ -1268,7 +1263,7 @@
    "weight": null,
    "hrv_7d": 106.3,
    "rhr_7d": 45.3,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-12-01",
@@ -1284,7 +1279,7 @@
    "weight": null,
    "hrv_7d": 106.4,
    "rhr_7d": 45,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-12-02",
@@ -1300,7 +1295,7 @@
    "weight": null,
    "hrv_7d": 102.4,
    "rhr_7d": 45.3,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-12-03",
@@ -1316,7 +1311,7 @@
    "weight": null,
    "hrv_7d": 102.2,
    "rhr_7d": 45.3,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-12-04",
@@ -1332,7 +1327,7 @@
    "weight": null,
    "hrv_7d": 98.2,
    "rhr_7d": 46.2,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-12-05",
@@ -1348,7 +1343,7 @@
    "weight": null,
    "hrv_7d": 111.2,
    "rhr_7d": 43.5,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-12-06",
@@ -1364,7 +1359,7 @@
    "weight": null,
    "hrv_7d": 99.2,
    "rhr_7d": 45.8,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-12-07",
@@ -1380,7 +1375,7 @@
    "weight": null,
    "hrv_7d": 84.5,
    "rhr_7d": 47,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-12-08",
@@ -1396,7 +1391,7 @@
    "weight": null,
    "hrv_7d": 72.2,
    "rhr_7d": 49,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-12-09",
@@ -1412,7 +1407,7 @@
    "weight": null,
    "hrv_7d": 60.2,
    "rhr_7d": 50.2,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-12-10",
@@ -1428,7 +1423,7 @@
    "weight": null,
    "hrv_7d": 57.2,
    "rhr_7d": 50.4,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-12-11",
@@ -1444,7 +1439,7 @@
    "weight": null,
    "hrv_7d": 58.8,
    "rhr_7d": 49.8,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-12-12",
@@ -1460,7 +1455,7 @@
    "weight": null,
    "hrv_7d": 64.6,
    "rhr_7d": 49.4,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-12-13",
@@ -1476,7 +1471,7 @@
    "weight": null,
    "hrv_7d": 59.9,
    "rhr_7d": 49.3,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-12-14",
@@ -1492,7 +1487,7 @@
    "weight": null,
    "hrv_7d": 66,
    "rhr_7d": 49,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-12-15",
@@ -1508,7 +1503,7 @@
    "weight": null,
    "hrv_7d": 69.6,
    "rhr_7d": 48.7,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-12-16",
@@ -1524,7 +1519,7 @@
    "weight": null,
    "hrv_7d": 75,
    "rhr_7d": 47.9,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-12-17",
@@ -1540,7 +1535,7 @@
    "weight": null,
    "hrv_7d": 86.4,
    "rhr_7d": 46.4,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-12-18",
@@ -1556,7 +1551,7 @@
    "weight": null,
    "hrv_7d": 91.4,
    "rhr_7d": 46.1,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-12-19",
@@ -1572,7 +1567,7 @@
    "weight": null,
    "hrv_7d": 90.4,
    "rhr_7d": 46,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-12-20",
@@ -1588,7 +1583,7 @@
    "weight": null,
    "hrv_7d": 88.7,
    "rhr_7d": 45.9,
-   "hrv_base": 87.4
+   "hrv_base": 87.6
   },
   {
    "date": "2026-12-21",
@@ -1597,24 +1592,40 @@
    "hrv": 106,
    "hrv_low": 65,
    "hrv_high": 158,
-   "rhr": 47,
+   "rhr": 46,
    "readiness": 1,
-   "acute": 661,
-   "chronic": 267,
+   "acute": 801,
+   "chronic": 293,
    "weight": null,
    "hrv_7d": 89.4,
-   "rhr_7d": 45.9,
-   "hrv_base": 87.4
+   "rhr_7d": 45.7,
+   "hrv_base": 87.6
+  },
+  {
+   "date": "2026-12-22",
+   "sleep_h": null,
+   "sleep_score": null,
+   "hrv": null,
+   "hrv_low": null,
+   "hrv_high": null,
+   "rhr": 45,
+   "readiness": null,
+   "acute": null,
+   "chronic": null,
+   "weight": null,
+   "hrv_7d": 89,
+   "rhr_7d": 45.3,
+   "hrv_base": 87.6
   }
  ],
  "recovery": {
-  "sleep_7d": 6.2,
+  "sleep_7d": 6.1,
   "sleep_base": 7.4,
-  "hrv_7d": 89.4,
-  "hrv_base": 87.4,
-  "rhr_7d": 45.9,
-  "rhr_base": 46.9,
-  "readiness_today": 1,
+  "hrv_7d": 89,
+  "hrv_base": 87.6,
+  "rhr_7d": 45.3,
+  "rhr_base": 46.8,
+  "readiness_today": null,
   "training_status": "OVERREACHING_5",
   "vo2max": 58.3
  },
@@ -1622,13 +1633,6 @@
   "ref_hr": 140,
   "rest_hr": 47,
   "pmc": [
-   {
-    "date": "2026-08-24",
-    "load": 0,
-    "fitness": 75.4,
-    "fatigue": 71.5,
-    "form": -6.2
-   },
    {
     "date": "2026-08-25",
     "load": 0,
@@ -2457,10 +2461,17 @@
    },
    {
     "date": "2026-12-21",
-    "load": 0,
-    "fitness": 58.6,
-    "fatigue": 73.5,
+    "load": 110,
+    "fitness": 61.2,
+    "fatigue": 89.2,
     "form": -25.8
+   },
+   {
+    "date": "2026-12-22",
+    "load": 0,
+    "fitness": 59.7,
+    "fatigue": 76.5,
+    "form": -28.0
    }
   ],
   "run_pace": [
@@ -2490,11 +2501,11 @@
    },
    {
     "date": "2026-08-09",
-    "pace_s_km": 345,
+    "pace_s_km": 344,
     "actual_pace_s_km": 297,
     "avg_hr": 155,
     "minutes": 21,
-    "pace_s_km_trend": 337.8
+    "pace_s_km_trend": 337.5
    },
    {
     "date": "2026-08-16",
@@ -2502,7 +2513,7 @@
     "actual_pace_s_km": 315,
     "avg_hr": 146,
     "minutes": 29,
-    "pace_s_km_trend": 337.2
+    "pace_s_km_trend": 337
    },
    {
     "date": "2026-08-21",
@@ -2510,7 +2521,7 @@
     "actual_pace_s_km": 286,
     "avg_hr": 143,
     "minutes": 21,
-    "pace_s_km_trend": 328
+    "pace_s_km_trend": 327.8
    },
    {
     "date": "2026-08-23",
@@ -2518,7 +2529,7 @@
     "actual_pace_s_km": 371,
     "avg_hr": 136,
     "minutes": 61,
-    "pace_s_km_trend": 332.4
+    "pace_s_km_trend": 332.2
    },
    {
     "date": "2026-09-06",
@@ -2526,7 +2537,7 @@
     "actual_pace_s_km": 308,
     "avg_hr": 155,
     "minutes": 32,
-    "pace_s_km_trend": 337.8
+    "pace_s_km_trend": 337.6
    },
    {
     "date": "2026-09-20",
@@ -2562,11 +2573,11 @@
    },
    {
     "date": "2026-10-22",
-    "pace_s_km": 341,
+    "pace_s_km": 340,
     "actual_pace_s_km": 326,
     "avg_hr": 144,
     "minutes": 56,
-    "pace_s_km_trend": 321.4
+    "pace_s_km_trend": 321.2
    },
    {
     "date": "2026-10-28",
@@ -2574,7 +2585,7 @@
     "actual_pace_s_km": 311,
     "avg_hr": 143,
     "minutes": 46,
-    "pace_s_km_trend": 325.4
+    "pace_s_km_trend": 325.2
    },
    {
     "date": "2026-11-05",
@@ -2582,7 +2593,7 @@
     "actual_pace_s_km": 353,
     "avg_hr": 137,
     "minutes": 50,
-    "pace_s_km_trend": 327
+    "pace_s_km_trend": 326.8
    },
    {
     "date": "2026-11-13",
@@ -2590,7 +2601,7 @@
     "actual_pace_s_km": 339,
     "avg_hr": 139,
     "minutes": 68,
-    "pace_s_km_trend": 325.8
+    "pace_s_km_trend": 325.6
    },
    {
     "date": "2026-11-20",
@@ -2598,7 +2609,7 @@
     "actual_pace_s_km": 322,
     "avg_hr": 133,
     "minutes": 50,
-    "pace_s_km_trend": 327.2
+    "pace_s_km_trend": 327
    },
    {
     "date": "2026-11-23",
@@ -2799,15 +2810,15 @@
   "headline": {
    "weeks_back": 6,
    "fitness": {
-    "now": 58.6,
-    "then": 70.8,
-    "change": -12.2
+    "now": 59.7,
+    "then": 77.6,
+    "change": -17.9
    },
-   "form": -25.8,
+   "form": -28.0,
    "run_pace": {
     "now": 313.8,
-    "then": 327,
-    "change": -13.2
+    "then": 326.8,
+    "change": -13.0
    },
    "bike_watts": {
     "now": null,
@@ -3008,10 +3019,10 @@
     "rides": 0,
     "long_ride_min": 0,
     "long_ride_target": 150,
-    "swim_km": 0.0,
-    "load": 0,
+    "swim_km": 2.0,
+    "load": 110,
     "current": true,
-    "ramp_pct": -100
+    "ramp_pct": -84
    }
   ],
   "cadence": [
@@ -3204,6 +3215,30 @@
  },
  "recent": [
   {
+   "date": "2026-12-21",
+   "sport": "strength",
+   "minutes": 97,
+   "km": null,
+   "avg_hr": 109,
+   "pace_s_km": null,
+   "avg_power": null,
+   "load": 56,
+   "aerobic_te": 2.299999952316284,
+   "track": false
+  },
+  {
+   "date": "2026-12-21",
+   "sport": "swim",
+   "minutes": 53,
+   "km": 2.0,
+   "avg_hr": 131,
+   "pace_s_km": null,
+   "avg_power": null,
+   "load": 54,
+   "aerobic_te": 2.700000047683716,
+   "track": false
+  },
+  {
    "date": "2026-12-20",
    "sport": "run",
    "minutes": 26,
@@ -3297,30 +3332,6 @@
    "avg_power": null,
    "load": 105,
    "aerobic_te": 3.299999952316284,
-   "track": false
-  },
-  {
-   "date": "2026-11-21",
-   "sport": "bike",
-   "minutes": 117,
-   "km": 39.9,
-   "avg_hr": 131,
-   "pace_s_km": null,
-   "avg_power": null,
-   "load": 274,
-   "aerobic_te": 4.199999809265137,
-   "track": false
-  },
-  {
-   "date": "2026-11-20",
-   "sport": "run",
-   "minutes": 50,
-   "km": 9.5,
-   "avg_hr": 133,
-   "pace_s_km": 322,
-   "avg_power": null,
-   "load": 90,
-   "aerobic_te": 2.9000000953674316,
    "track": false
   }
  ]
