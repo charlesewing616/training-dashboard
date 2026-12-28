@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T07:50+00:00",
+ "generated": "2026-12-28T07:53+00:00",
  "today": "2026-12-28",
  "week_no": 11,
  "race": {
@@ -175,9 +175,9 @@
    "week": 11,
    "start": "2026-12-28",
    "phase": "Flex build",
-   "thursday": "75 min total, Standard session",
-   "saturday": "2.75 hrs + 20 min run",
-   "notes": "Build week instead of recovery: weeks 7\u20139 left no load to recover from. New Year\u2019s Day easy"
+   "thursday": "65 min solo, 2 \u00d7 8 min tempo",
+   "saturday": "2.75 hrs + 15 min run",
+   "notes": "Build week instead of recovery: weeks 7\u201310 left no load to recover from; long run on Wed 30 Dec. New Year\u2019s Day easy"
   },
   {
    "week": 12,
@@ -221,77 +221,16 @@
   }
  ],
  "this_week": {
-  "week": 10,
-  "start": "2026-12-21",
+  "week": 11,
+  "start": "2026-12-28",
   "status": "planned",
   "days": [
    {
     "day": "Mon",
-    "date": "2026-12-21",
-    "session": "Easy swim, or home strength if no pool",
-    "tier": "C",
-    "target": "Swim: about 1,200 m easy, 30\u201335 min, no pull buoy or paddles, shoulder pain: stop. No pool: 30 min of side-lying hip abduction, single-leg glute bridge, split squat (knee tracking over the 2nd toe), band pull-aparts, face pulls or Y-raises, calf raises",
-    "done": [
-     {
-      "sport": "swim",
-      "minutes": 53,
-      "km": 2.0
-     },
-     {
-      "sport": "strength",
-      "minutes": 97,
-      "km": null
-     }
-    ]
-   },
-   {
-    "day": "Tue",
-    "date": "2026-12-22",
-    "session": "Easy run + strides",
-    "tier": "B",
-    "target": "46 min: 40 min at 5:20\u20135:45/km, HR under 145, then 6 \u00d7 20 s strides (relaxed fast, full walk-back). Replaces club track this week",
-    "workout": {
-     "sport": "run",
-     "steps": [
-      {
-       "type": "other",
-       "min": 40,
-       "pace": [
-        "5:45",
-        "5:20"
-       ],
-       "hr": [
-        0,
-        145
-       ],
-       "note": "Easy, HR under 145"
-      },
-      {
-       "type": "other",
-       "min": 6,
-       "note": "6 x 20 s strides, relaxed fast, full walk-back"
-      }
-     ]
-    },
-    "done": [
-     {
-      "sport": "bike",
-      "minutes": 83,
-      "km": 32.6
-     },
-     {
-      "sport": "run",
-      "minutes": 28,
-      "km": 5.2
-     }
-    ]
-   },
-   {
-    "day": "Wed",
-    "date": "2026-12-23",
+    "date": "2026-12-28",
     "session": "Bike sweet spot 3 \u00d7 12 min",
     "tier": "B",
-    "target": "70 min: 15 min building 120\u2192180 W; 3 \u00d7 12 min at 205\u2013215 W, 5 min at 120\u2013130 W between; 10 min easy; 80\u201390 rpm. Outdoors without power: reps at HR 152\u2013162, RPE 6\u20137, steady on the flat. HR over 172 in rep 3: stop after 2 reps. Not a VO2 workout. If resting HR is still 51+ or readiness under 30 on Wednesday morning: 60 min Zone 2 instead",
+    "target": "70 min: 15 min building 120\u2192180 W; 3 \u00d7 12 min at 205\u2013215 W, 5 min at 120\u2013130 W between; 10 min easy; 80\u201390 rpm. Outdoors without power: reps at HR 152\u2013162, RPE 6\u20137, on a flat road or steady drag, not the steep climbs. HR over 172 in rep 3: stop after 2 reps. Not a VO2 workout. Resting HR 5+ above usual or readiness under 30 that morning: 60 min Zone 2 instead",
     "workout": {
      "sport": "bike",
      "steps": [
@@ -351,11 +290,42 @@
     "done": []
    },
    {
-    "day": "Thu",
-    "date": "2026-12-24",
+    "day": "Tue",
+    "date": "2026-12-29",
+    "session": "Easy run + strides",
+    "tier": "B",
+    "target": "41 min: 35 min at 5:20\u20135:45/km, HR under 145, then 6 \u00d7 20 s strides (relaxed fast, full walk-back). Replaces club track over the holidays",
+    "workout": {
+     "sport": "run",
+     "steps": [
+      {
+       "type": "other",
+       "min": 35,
+       "pace": [
+        "5:45",
+        "5:20"
+       ],
+       "hr": [
+        0,
+        145
+       ],
+       "note": "Easy, HR under 145"
+      },
+      {
+       "type": "other",
+       "min": 6,
+       "note": "6 x 20 s strides, relaxed fast, full walk-back"
+      }
+     ]
+    },
+    "done": []
+   },
+   {
+    "day": "Wed",
+    "date": "2026-12-30",
     "session": "Long run, solo, 65 min",
     "tier": "A",
-    "target": "65 min: 25 min easy at 5:20\u20135:45/km, HR under 145; 2 \u00d7 8 min at 4:30\u20134:45/km, HR under 168, 2 min jog between; easy to make 65 min, HR under 145. Carb snack 1\u20132 hrs before. Knee or foot pain: walk home and tell me",
+    "target": "65 min: 25 min easy at 5:20\u20135:45/km, HR under 145; 2 \u00d7 8 min at 4:30\u20134:45/km, HR under 168, 2 min jog between; easy to make 65 min, HR under 145. Flat route. Carb snack 1\u20132 hrs before. Knee or foot pain: walk home and tell me. On Wednesday because of New Year\u2019s Eve",
     "workout": {
      "sport": "run",
      "garmin_target": "hr",
@@ -415,34 +385,30 @@
       }
      ]
     },
-    "done": [
-     {
-      "sport": "bike",
-      "minutes": 103,
-      "km": 38.8
-     }
-    ]
+    "done": []
+   },
+   {
+    "day": "Thu",
+    "date": "2026-12-31",
+    "session": "Easy swim",
+    "tier": "C",
+    "target": "1,500 m, about 40 min: 300 easy, 3 \u00d7 300 steady with 30 s rest, 300 easy; no pull buoy or paddles; shoulder pain: stop. Second easy swim before the CSS test Mon 4 Jan. No pool: 30 min home strength (hip abduction, single-leg bridge, split squat, band pull-aparts, calf raises)",
+    "done": []
    },
    {
     "day": "Fri",
-    "date": "2026-12-25",
+    "date": "2027-01-01",
     "session": "Off",
-    "target": "Christmas",
+    "target": "New Year\u2019s Day",
     "tier": "",
-    "done": [
-     {
-      "sport": "run",
-      "minutes": 28,
-      "km": 5.0
-     }
-    ]
+    "done": []
    },
    {
     "day": "Sat",
-    "date": "2026-12-26",
+    "date": "2027-01-02",
     "session": "Long ride, Zone 2, + 15 min brick",
     "tier": "A",
-    "target": "2.5 hrs continuous. Zwift: 15 min building 120\u2192145 W, then 145\u2013160 W (cap 174 W). Outdoors: HR under 145 on the flat, under 150 on climbs, sit and spin 80+ rpm uphill (hip). 60 g carbs per hour from minute 30. Then 15 min (about 2.7 km) at 5:20\u20135:45/km, HR under 150: easy, not 4:40s",
+    "target": "2.75 hrs continuous. Zwift: 15 min building 120\u2192145 W, then 145\u2013165 W (cap 174 W). Outdoors: HR under 145 on the flat, under 152 on climbs, sit and spin 80+ rpm uphill (hip); pick the flatter loop. 60\u201370 g carbs per hour from minute 30. Then 15 min (about 2.7 km) at 5:20\u20135:45/km, HR under 150",
     "workout": {
      "sport": "bike",
      "steps": [
@@ -461,10 +427,10 @@
       },
       {
        "type": "other",
-       "min": 130,
+       "min": 145,
        "power": [
         145,
-        160
+        165
        ],
        "hr": [
         0,
@@ -474,7 +440,7 @@
         80,
         90
        ],
-       "note": "Zone 2, continuous, cap 174 W. Outdoors: HR under 145 flat, 150 climbs. 60 g carbs/h from min 30. Then 15 min easy run, HR under 150"
+       "note": "Zone 2, continuous, cap 174 W. Outdoors: HR under 145 flat, 152 climbs. 60-70 g carbs/h from min 30. Then 15 min easy run, HR under 150"
       },
       {
        "type": "cooldown",
@@ -494,9 +460,9 @@
    },
    {
     "day": "Sun",
-    "date": "2026-12-27",
+    "date": "2027-01-03",
     "session": "Off",
-    "target": "Recovery",
+    "target": "Recovery before the CSS test Mon 4 Jan",
     "tier": "",
     "done": []
    }
@@ -540,26 +506,45 @@
   }
  ],
  "coach": {
-  "week": 9,
-  "week_start": "2026-12-14",
-  "written": "2026-12-21",
-  "verdict": "One A session, done well: the longest ride of the block. Everything else was off-plan and hard, and there was no long run again.",
+  "week": 10,
+  "week_start": "2026-12-21",
+  "written": "2026-12-27",
+  "verdict": "Neither A session: no long run (the last was 25 Nov) and no Saturday ride or brick; the sweet spot was missed too. The swim was the best of the block.",
   "points": [
-   "Saturday ride: 84.8 km outdoors, 3:35 moving, 861 m climbing, HR 142 average: the longest ride of the block, but no power recorded and no brick run.",
-   "Monday 4.5 km at 4:11/km, HR 164 (easy swim planned); Wednesday a Zwift VO2 workout, 5 x 2 min at about 296 W (sweet spot 3 x 12 planned). Sunday 26 min at 5:03/km, HR 148 on a rest day.",
-   "No track, long run, gym or swim. About 5 h in total; the last long run was 25 Nov, and running is about 1.5 h in four weeks.",
-   "Recovery split: HRV 89 vs 87 ms and resting HR 46 vs 47 over the week, but sleep 6.2 h vs 7.4, a 2.6 h night after the ride (HRV 27) and Garmin readiness 1 from Saturday to Monday.",
-   "Week 10 keeps the 20 Dec plan: Thursday 65 min solo with 2 x 8 min tempo, Saturday 2.5 h + 15 min. FTP retest moved to Wed 6 Jan; week 11 becomes a build week."
+   "About 4.9 hrs moving (bike 3.1, run 0.9, swim 0.9) plus 97 min yoga.",
+   "Monday swim 2,000 m in 53 min, 825 m and 900 m continuous at about 2:27/100 m, RPE 3.",
+   "Tuesday 1:25 hilly ride at HR 141, then 5.2 km at 5:28/km, HR 139: a good easy brick. Thursday 1:42 hilly ride at HR 137, climbs to 170\u2013177.",
+   "Christmas Day 5 km progression, last km 4:34 at HR 168. No run over 30 min in five weeks.",
+   "Recovery: sleep 6.6 h vs 7.2 baseline, HRV 80 vs 87 ms, resting HR 50 vs 47; 3.0 h and 4.1 h nights on 23 and 27 Dec. Week 11 holds the long run at 65 min (Wed 30 Dec) and the ride at 2.75 hrs + 15 min."
   ],
-  "focus": "Get the Thursday long run done: no long run for four weeks. Easy means HR under 145, and Wednesday's sweet spot only if resting HR is back under 51.",
+  "focus": "The Wednesday long run: 65 min with 2 \u00d7 8 min tempo, easy parts under HR 145. Saturday 2.75 hrs Zone 2 then the 15 min run.",
   "flags": [
    "No long run since 25 Nov",
-   "Unplanned hard sessions",
-   "Short sleep after Saturday",
-   "No power on outdoor rides"
+   "Both A sessions missed",
+   "Short nights on 23 and 27 Dec"
   ]
  },
  "coach_history": [
+  {
+   "week": 9,
+   "week_start": "2026-12-14",
+   "written": "2026-12-21",
+   "verdict": "One A session, done well: the longest ride of the block. Everything else was off-plan and hard, and there was no long run again.",
+   "points": [
+    "Saturday ride: 84.8 km outdoors, 3:35 moving, 861 m climbing, HR 142 average: the longest ride of the block, but no power recorded and no brick run.",
+    "Monday 4.5 km at 4:11/km, HR 164 (easy swim planned); Wednesday a Zwift VO2 workout, 5 x 2 min at about 296 W (sweet spot 3 x 12 planned). Sunday 26 min at 5:03/km, HR 148 on a rest day.",
+    "No track, long run, gym or swim. About 5 h in total; the last long run was 25 Nov, and running is about 1.5 h in four weeks.",
+    "Recovery split: HRV 89 vs 87 ms and resting HR 46 vs 47 over the week, but sleep 6.2 h vs 7.4, a 2.6 h night after the ride (HRV 27) and Garmin readiness 1 from Saturday to Monday.",
+    "Week 10 keeps the 20 Dec plan: Thursday 65 min solo with 2 x 8 min tempo, Saturday 2.5 h + 15 min. FTP retest moved to Wed 6 Jan; week 11 becomes a build week."
+   ],
+   "focus": "Get the Thursday long run done: no long run for four weeks. Easy means HR under 145, and Wednesday's sweet spot only if resting HR is back under 51.",
+   "flags": [
+    "No long run since 25 Nov",
+    "Unplanned hard sessions",
+    "Short sleep after Saturday",
+    "No power on outdoor rides"
+   ]
+  },
   {
    "week": 8,
    "week_start": "2026-12-07",
@@ -635,25 +620,6 @@
     "Long run easy parts too hard",
     "No swim yet",
     "Zwift loaded an old workout version"
-   ]
-  },
-  {
-   "week": 4,
-   "week_start": "2026-11-09",
-   "written": "2026-11-15",
-   "verdict": "Three of four key sessions done, but the long ride was missed and track went hard again.",
-   "points": [
-    "Tuesday track: 8 x 800 m in the rain at about 3:27/km, HR 172 average, max 199. That's well past 'controlled' (3:45-3:55/km).",
-    "Sweet spot 3 x 12 min held at exactly 214 W each rep, inside 210-218 W. Textbook.",
-    "Long run moved to Friday morning: 12.2 km in 68 min at 5:33/km, HR 139, max 152. Easy legs truly easy, but no tempo blocks.",
-    "Saturday long ride missed after a 4.75 h night (HRV 38, readiness 1). Sunday evening was a 44 min Zwift session instead: 178 W average with efforts to 273-318 W, HR max 176. Not a substitute for Zone 2 volume.",
-    "About 3.2 h in total (run 1.5 h, bike 1.75 h); no gym or swim logged. Recovery fine over the week: sleep 7.2 h vs 6.8, HRV 92 vs 91, resting HR 46 vs 47."
-   ],
-   "focus": "Get the 2.5 hr Zone 2 ride done this week; no ride has gone past about 2:10 yet. Track at 3:45-3:55/km, not faster.",
-   "flags": [
-    "Long ride missed",
-    "Track run too hard",
-    "Short night before Saturday"
    ]
   }
  ],
@@ -3061,7 +3027,7 @@
     "run_min": 0,
     "runs": 0,
     "long_run_min": 0,
-    "long_run_target": 75,
+    "long_run_target": 65,
     "bike_min": 0,
     "rides": 0,
     "long_ride_min": 0,
