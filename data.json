@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T07:50+00:00",
+ "generated": "2026-12-30T20:24+00:00",
  "today": "2026-12-30",
  "week_no": 11,
  "race": {
@@ -396,9 +396,64 @@
    {
     "day": "Thu",
     "date": "2026-12-31",
-    "session": "Easy swim",
-    "tier": "C",
-    "target": "1,500 m, about 40 min: 300 easy, 3 \u00d7 300 steady with 30 s rest, 300 easy; no pull buoy or paddles; shoulder pain: stop. Second easy swim before the CSS test Mon 4 Jan. No pool: 30 min home strength (hip abduction, single-leg bridge, split squat, band pull-aparts, calf raises)",
+    "session": "Norwegian 4 \u00d7 4 min run",
+    "tier": "B",
+    "target": "35 min: 5 min at 5:30\u20135:45/km; 4 \u00d7 4 min at 3:45\u20133:50/km, 3 min jog at 5:45\u20135:50/km between; 5 min easy at 6:00\u20136:30/km. Start the first rep at 3:50; HR builds to 180\u2013190. Replaces the easy swim. Knee or foot pain: stop",
+    "workout": {
+     "sport": "run",
+     "steps": [
+      {
+       "type": "warmup",
+       "min": 5,
+       "pace": [
+        "5:45",
+        "5:30"
+       ],
+       "note": "Easy"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "type": "interval",
+         "min": 4,
+         "pace": [
+          "3:50",
+          "3:45"
+         ],
+         "note": "Hard, controlled. First rep at 3:50"
+        },
+        {
+         "type": "recovery",
+         "min": 3,
+         "pace": [
+          "5:50",
+          "5:45"
+         ],
+         "note": "Jog"
+        }
+       ]
+      },
+      {
+       "type": "interval",
+       "min": 4,
+       "pace": [
+        "3:50",
+        "3:45"
+       ],
+       "note": "Last hard rep"
+      },
+      {
+       "type": "cooldown",
+       "min": 5,
+       "pace": [
+        "6:30",
+        "6:00"
+       ],
+       "note": "Easy"
+      }
+     ]
+    },
     "done": []
    },
    {
@@ -1598,30 +1653,30 @@
   },
   {
    "date": "2026-12-30",
-   "sleep_h": null,
-   "sleep_score": null,
-   "hrv": null,
-   "hrv_low": null,
-   "hrv_high": null,
+   "sleep_h": 10.25,
+   "sleep_score": 88,
+   "hrv": 84,
+   "hrv_low": 62,
+   "hrv_high": 163,
    "rhr": 47,
-   "readiness": 31,
-   "acute": null,
-   "chronic": null,
+   "readiness": 54,
+   "acute": 324,
+   "chronic": 451,
    "weight": null,
-   "hrv_7d": 80.2,
+   "hrv_7d": 80.7,
    "rhr_7d": 48.6,
    "hrv_base": 82.6
   }
  ],
  "recovery": {
-  "sleep_7d": 6.2,
+  "sleep_7d": 6.8,
   "sleep_base": 7.1,
-  "hrv_7d": 80.2,
+  "hrv_7d": 80.7,
   "hrv_base": 82.6,
   "rhr_7d": 48.6,
   "rhr_base": 47.6,
-  "readiness_today": 31,
-  "training_status": "PRODUCTIVE_5",
+  "readiness_today": 54,
+  "training_status": "PRODUCTIVE_3",
   "vo2max": 58.4
  },
  "progress": {
